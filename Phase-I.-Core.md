@@ -17,7 +17,7 @@ Things to clean out in Phase I:
 - [Macros](#macros)
 - [Core](#core) (except for Main.cs and ScreenCapture.cs, see core section on why)
 - [Network](#network)
-- HotKeys
+- [HotKeys](#hotkeys)
 - Scripts
 - Gumps
 - Filters
@@ -172,3 +172,32 @@ Mostly clean, but there are some MainWindow calls in Handlers.cs:
     - MW.UpdateControlLocks() (feature negotiation)
 - OnPartyMessage
     - MW.MapWindow.UpdateMap() (party stuff)
+
+## HotKeys
+
+### Overview
+
+Each hotkey entry contains some UI stuff:
+
+- It's tree node in UI tree view
+- Label (that is a part of that tree node)
+
+You can't create a hotkey without a tree node (or a label control
+for that matter). These will have to be refactored somehow.
+
+Current idea so far:
+
+- Build tree on UI side
+    - Load: iterate over all keys registered so far and feed them into the tree
+    - Add/Remove/Update: via delegates
+
+### By-file breakdown
+
+- Misc.cs
+    - MW.ToggleDamageTracker()
+        - Changes checkbox state
+        - Stops the tracker if World.Player == null
+- HotKeys.cs
+    - WinForms TreeNode
+    - WinForms Keys
+    - WinForms Label (part of the tree node?)
