@@ -19,7 +19,7 @@ Things to clean out in Phase I:
 - [Network](#network)
 - [HotKeys](#hotkeys)
 - [Scripts](#scripts)
-- Gumps
+- [Gumps](#gumps)
 - Filters
 
 Most issues in those usually boil down to a mix of these:
@@ -222,3 +222,18 @@ TBD;
 - ScriptVariables.cs
     - MW.SaveScriptVariables()
         - calls ScriptManager refresh script list
+## Gumps
+
+### Overview
+
+These are almost clean — just a few calls to clipboard.
+One of the easiest, really.
+
+### By-file breakdown
+
+- MobileInfoGump
+    - Clipboard
+- ItemInfoGump
+    - Clipboard
+- SystemMessagesGump
+    - Clipboard
