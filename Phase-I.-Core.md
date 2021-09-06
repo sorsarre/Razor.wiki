@@ -20,7 +20,7 @@ Things to clean out in Phase I:
 - [HotKeys](#hotkeys)
 - [Scripts](#scripts)
 - [Gumps](#gumps)
-- Filters
+- [~~Filters~~](#filters)
 
 Most issues in those usually boil down to a mix of these:
 
