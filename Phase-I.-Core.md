@@ -16,7 +16,7 @@ Things to clean out in Phase I:
 - [Agents](#agents)
 - [Macros](#macros)
 - [Core](#core) (except for Main.cs and ScreenCapture.cs, see core section on why)
-- Network
+- [Network](#network)
 - HotKeys
 - Scripts
 - Gumps
@@ -147,3 +147,28 @@ These are to some extent shared by all agents.
 - IgnoreAgent.cs
 - ScavengerAgent.cs
 - Agents.cs
+
+## Network
+
+### Overview
+
+Mostly clean, but there are some MainWindow calls in Handlers.cs:
+
+- CreateCharacter
+    - MW.UpdateControlLocks()
+- PlayCharacter
+    - MW.UpdateControlLocks()
+- SetSkillLock
+    - MW.UpdateSkill(...)
+- Skills
+    - MW.RedrawSkills()
+    - MW.UpdateSkill(...)
+- LoginConfirm
+    - MW.UpdateTitle() (shard & whatever)
+- MobileStatus
+    - MW.UpdateTitle() (player name)
+- RunUOProtocolExtension
+    - MW.MapWindow.UpdateMap() (custom party information)
+    - MW.UpdateControlLocks() (feature negotiation)
+- OnPartyMessage
+    - MW.MapWindow.UpdateMap() (party stuff)
