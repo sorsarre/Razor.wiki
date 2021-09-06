@@ -33,7 +33,7 @@ Most issues in those usually boil down to a mix of these:
 
 ## Core
 
-### Issues encountered in Core (Phase I)
+### Issues encountered in Core
 
 - UI list management (4x)
 - Hotkey management at runtime (HotKey is not thread-safe atm, gotta be split first)
