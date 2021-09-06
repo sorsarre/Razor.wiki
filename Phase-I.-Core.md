@@ -1,4 +1,4 @@
-## Issues encountered in Core (Phase I)
+### Issues encountered in Core (Phase I)
 
 - UI list management (4x)
 - Hotkey management at runtime (HotKey is not thread-safe atm, gotta be split first)
@@ -8,7 +8,7 @@
 - Engine initialization is heavily intermixed with UI code (see Main.cs)
 
 
-## By-file breakdown
+### By-file breakdown
 
 - FriendsManager.cs
     - UI list management (2x, groups + members in each)
