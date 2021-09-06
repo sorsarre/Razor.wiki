@@ -13,7 +13,7 @@ Therefore, for Phase I any refactoring aside from relocating UI code is out of t
 
 Things to clean out in Phase I:
 
-- Agents
+- [Agents](#agents)
 - [Macros](#macros)
 - [Core](#core) (except for Main.cs and ScreenCapture.cs, see core section on why)
 - Network
@@ -112,3 +112,38 @@ somehow?
 - MacroVariables.cs
     - One call to MainWindow.SaveMacroVariables()
         Which really just refreshes the macro variables list
+
+## Agents
+
+### Overview
+
+All agent code follows a similar pattern informed by their UI implementation:
+each agent has a combobox for picking agent instance and a set of buttons for
+configuration and operation, as well as a list view to display a specific agent's
+current configuration.
+
+The only exception is Agents.cs -- it serves as the base class and also seems
+to manage the combo box determining agent type currently displayed in the UI.
+
+The biggest problem right now is that it's hard to isolate just one agent from the UI code. Gotta think of some solution that would let us do them one by one instead of the whole bunch.
+
+### Typical problems
+
+These are to some extent shared by all agents.
+
+- UI list management (instance config)
+- UI combo-box management (instance list)
+- Configuring buttons
+- Sending window management on targeting (showing MainWin on successful target)
+
+### By-file breakdown
+
+- UseOnceAgent.cs
+- SellAgent.cs
+- RestockAgent.cs
+- BuyAgent.cs
+- SearchExemptionAgent.cs
+- OrganizerAgent.cs
+- IgnoreAgent.cs
+- ScavengerAgent.cs
+- Agents.cs
