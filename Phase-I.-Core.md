@@ -14,8 +14,8 @@ Therefore, for Phase I any refactoring aside from relocating UI code is out of t
 Things to clean out in Phase I:
 
 - Agents
-- Macros
-- Core (except for Main.cs and ScreenCapture.cs, see core section on why)
+- [Macros](#macros)
+- [Core](#core) (except for Main.cs and ScreenCapture.cs, see core section on why)
 - Network
 - HotKeys
 - Scripts
