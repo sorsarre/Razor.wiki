@@ -74,3 +74,41 @@ Most issues in those usually boil down to a mix of these:
     - MessageBox
 - Utility.cs
     - MessageBox
+
+## Macros
+
+### Notes
+
+There seems to be a targeting pattern -- if we request
+targeting from UI, it is usually followed by a ShowMe()
+in the callback. I wonder if that could be formalized
+somehow?
+
+### By-file breakdown
+
+- Macro.cs
+    - UI list management (display macro / current operation highlight)
+    - UI wait timer management
+    - MessageDialog
+- Actions.cs
+    Much easier than it seems at a first glance o_O
+    - Each action exposes it's own ToolStripMenuItem[] bunch
+    - Some show main window stuff on re-targets
+    - Possible solution:
+        - Get rid of full stuff in actions themselves
+        - For each action class, create a UI class that
+            would do the stuff with window management and
+            providing menu items. The 'after' stuff with UI
+            could be done by way of a callback.
+            Input boxes for editing go the same venue -- into
+            UI class, which then modifies the underlying macro
+            action.
+- MacroManager.cs
+    - UI TreeView management (macro dirs, macro variables, etc)
+    - Some MainWindow.WaitDisplay management
+    - MainWindow.PlayMacro
+        - Change play button text to "Stop"
+        - Disables "Record..." button
+- MacroVariables.cs
+    - One call to MainWindow.SaveMacroVariables()
+        Which really just refreshes the macro variables list
