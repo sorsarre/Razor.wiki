@@ -18,7 +18,7 @@ Things to clean out in Phase I:
 - [Core](#core) (except for Main.cs and ScreenCapture.cs, see core section on why)
 - [Network](#network)
 - [HotKeys](#hotkeys)
-- Scripts
+- [Scripts](#scripts)
 - Gumps
 - Filters
 
@@ -201,3 +201,24 @@ Current idea so far:
     - WinForms TreeNode
     - WinForms Keys
     - WinForms Label (part of the tree node?)
+
+## Scripts
+
+### Overview
+
+TBD;
+
+### By-file breakdown
+
+- ScriptManager.cs
+    - Script file tree
+    - Script variables list
+    - WinForms Clipboard calls
+    - MW.LockScriptUI()
+    - MW.RazorScriptEditorWindow?.LockScriptUI()
+- Commands.cs
+    - Unnecessary WinForms reference
+    - ScriptManager.RedrawScriptVariables()
+- ScriptVariables.cs
+    - MW.SaveScriptVariables()
+        - calls ScriptManager refresh script list
