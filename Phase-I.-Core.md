@@ -237,3 +237,7 @@ One of the easiest, really.
     - Clipboard
 - SystemMessagesGump
     - Clipboard
+
+## ~~Filters~~
+
+Filters are done and in review / testing.
