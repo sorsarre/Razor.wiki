@@ -29,6 +29,13 @@ Most issues in those usually boil down to a mix of these:
 - Some direct calls to MainWindow to invoke some UI logic
 - WinForms clipboard (that's the most harmless one)
 
+# DoD
+
+- There should be no UI code in core features (macros, scripts, agents, counters, etc);
+- Each part refactored should have a test plan written out and executed;
+- All calls to UI should happen either as callbacks that the UI code subscribes to, or via some sort of frontend interface;
+- Phase II will be focusing on cleaning up the remaining mess with Core initialization, end result — running headless.
+
 # Issues by part
 
 ## Core
