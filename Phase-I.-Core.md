@@ -6,7 +6,7 @@ Razor has a specific pattern implementing its various objects (filters, counters
 - The static manager interface also manages UI representation — mostly by way of filling the lists in UI
 - If the need arises, parts of MainWindow are called directly via a global reference
 
-For Phase I, the goal is to remove the UI code from the core entities and place it somewhere closer to actual UI code.
+For Phase I, the goal is to remove the UI code from the core entities and place it somewhere closer to the actual UI code.
 
 Unit tests are non-existent due to the UI tangle and the pervasive use of everything-is-a-global-static-manager-of-itself pattern.
 Therefore, for Phase I any refactoring aside from relocating UI code is out of the scope for the sake of reduced review & testing effort.
