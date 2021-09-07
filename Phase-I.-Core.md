@@ -245,6 +245,8 @@ One of the easiest, really.
 - SystemMessagesGump
     - Clipboard
 
-## ~~Filters~~
+## Filters
 
-Filters are done and in review / testing.
+Filters are done and in review as of writing.
+
+**FIXME** Test plans for Filters
