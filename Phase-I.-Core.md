@@ -98,7 +98,7 @@ somehow?
     - UI wait timer management
     - MessageDialog
 - Actions.cs
-    Much easier than it seems at a first glance o_O
+    - Much easier than it seems at a first glance o_O
     - Each action exposes it's own ToolStripMenuItem[] bunch
     - Some show main window stuff on re-targets
     - Possible solution:
