@@ -247,6 +247,6 @@ One of the easiest, really.
 
 ## Filters
 
-Filters are done and in review as of writing.
+Filters are done and in review as of writing. PR: https://github.com/markdwags/Razor/pull/175
 
 **FIXME** Test plans for Filters
